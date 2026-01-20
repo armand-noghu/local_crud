@@ -1,0 +1,23 @@
+name: local_crud
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  collection: ^1.19.1
+  flutter:
+    sdk: flutter
+  get_it: ^9.2.0
+  hive_flutter: ^1.1.0
+  uuid: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
